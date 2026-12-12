@@ -1,0 +1,17 @@
+# gradio
+# torch
+# torchvision
+# spaces
+# pillow
+# numpy
+# pandas
+# opencv-python-headless
+# matplotlib
+
+
+spaces
+numpy
+pandas
+pillow
+opencv-python-headless
+matplotlib
